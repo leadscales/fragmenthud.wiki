@@ -1,6 +1,7 @@
 # User Backgrounds
+Don't like FRAGMENTHUD's default animated background? You can add your own very easily.
 
-# Creating a custom background
+## Creating a custom background
 If you already have a background you want the HUD to use, skip to step 7.
 1. Download and install [VTFEdit Reloaded](https://gamebanana.com/tools/10059).
 2. Open it.

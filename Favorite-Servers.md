@@ -1,6 +1,7 @@
 # Favorite Servers
+FRAGMENTHUD supports adding quick links to your favorite community servers.
 
-# Adding Favorite Servers
+## Adding Favorite Servers
 1. Go to `<TF2 ROOT>/tf/custom/fragmenthud/user/`
 2. Copy and paste the file `servers.res.example` in the same directory, and rename it to `servers.res`.
 3. Adjust the "command" and "tooltip" values to your needs.
