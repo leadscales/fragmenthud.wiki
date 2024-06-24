@@ -11,7 +11,7 @@ First, go to the English section of the file and find the string you want to tra
 ### Step 3
 Open a pull request with the translated TOML file, and I will convert it to VDF and add it to the HUD. If you do not know how to do this, send me the translated file via telegram or discord (`leadscales` on both), and I'll add it manually.
 
-Please, please, please, do ***NOT*** manually regenerate the language files!!! GitHub is dead set on thinking that they're binary files, and it's a pain in the rear resolve conflicts because of that.
+Please, please, please, do ***NOT*** manually regenerate the language files!!! GitHub is dead set on thinking that they're binary files, and it's a pain in the rear to resolve conflicts because of that.
 
 ## New lines and double quotes
 
